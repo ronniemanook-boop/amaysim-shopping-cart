@@ -1,0 +1,28 @@
+{
+  "name": "shopping-cart-exercise-ronniemanook-boop",
+  "version": "1.0.0",
+  "description": "Amaysim is rebuilding our shopping cart. In this new version we want to allow our customers to purchase multiple SIM cards simultaneously. You have been engaged to build this new version.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test:positive": "node --experimental-vm-modules node_modules/jest/bin/jest.js tests/cart.positive.test.js",
+    "test:negative": "node --experimental-vm-modules node_modules/jest/bin/jest.js tests/cart.negative.test.js",
+    "test:edge": "node --experimental-vm-modules node_modules/jest/bin/jest.js tests/cart.edge.test.js",
+    "test:all": "node --experimental-vm-modules node_modules/jest/bin/jest.js",
+    "start": "node src/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/work-for-amaysim/shopping-cart-exercise-ronniemanook-boop.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/work-for-amaysim/shopping-cart-exercise-ronniemanook-boop/issues"
+  },
+  "homepage": "https://github.com/work-for-amaysim/shopping-cart-exercise-ronniemanook-boop#readme",
+  "devDependencies": {
+    "jest": "^30.3.0"
+  }
+}
